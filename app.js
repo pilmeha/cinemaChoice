@@ -114,6 +114,20 @@ modalChoose.addEventListener('click', () => {
   formSection.scrollIntoView({ behavior: 'smooth' });
 });
 
+function launchConfetti() {
+  const colors = ['#e50914', '#f9a825', '#00bcd4', '#9c27b0', '#4caf50', '#e91e63'];
+  for (let i = 0; i < 70; i++) {
+    const el = document.createElement('div');
+    el.className = 'confetti';
+    el.style.left = Math.random() * 100 + 'vw';
+    el.style.background = colors[Math.floor(Math.random() * colors.length)];
+    el.style.animationDelay = (Math.random() * 0.4) + 's';
+    el.style.animationDuration = (1.6 + Math.random() * 1.6) + 's';
+    document.body.appendChild(el);
+    setTimeout(() => el.remove(), 4000);
+  }
+}
+
 // AJAX-отправка в Formspree
 form.addEventListener('submit', async e => {
   e.preventDefault();
@@ -130,6 +144,7 @@ form.addEventListener('submit', async e => {
     if (res.ok) {
       formStatus.textContent = 'Заявка отправлена! 🎉';
       formStatus.className = 'form-status ok';
+      launchConfetti();
       form.reset();
     } else {
       throw new Error('HTTP ' + res.status);
