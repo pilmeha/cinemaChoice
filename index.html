@@ -35,15 +35,15 @@
             <form id="pick-form" action="https://formspree.io/f/mljnrndj" method="POST">
                 <label>
                     Фильм
-                    <input type="text" name="movie" id="form-movie" required placeholder="Выбери фильм из списка выше">
+                    <input type="text" name="movie" id="form-movie" required placeholder="Выбери фильм из списка выше или предложи свой">
                 </label>
                 <label>
                     Твоё имя
-                    <input type="text" name="name" required>
+                    <input type="text" name="name" required placeholder="Например Маргарита">
                 </label>
                 <label>
                     Комментарий
-                    <textarea name="comment" rows="3"></textarea>
+                    <textarea name="comment" rows="3" placeholder="Не знаю что тут писать"></textarea>
                 </label>
                 <button type="submit">Отправить</button>
                 <p id="form-status" class="form-status"></p>
