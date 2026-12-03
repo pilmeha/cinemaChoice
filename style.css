@@ -118,3 +118,10 @@ form button {
 body.modal-open {
   overflow: hidden;
 }
+
+.tag.genre-comedy    { background: #f9a825; color: #111; }
+.tag.genre-romance   { background: #e91e63; color: #fff; }
+.tag.genre-scifi     { background: #00bcd4; color: #111; }
+.tag.genre-drama     { background: #9c27b0; color: #fff; }
+.tag.genre-fantasy   { background: #673ab7; color: #fff; }
+.tag.genre-adventure { background: #4caf50; color: #fff; }

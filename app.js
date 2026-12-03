@@ -19,9 +19,28 @@ const formSection = document.getElementById('form-section');
 
 let currentMovie = null;
 
+const GENRE_CLASSES = {
+  'Комедия': 'genre-comedy',
+  'Романтика': 'genre-romance',
+  'Фантастика': 'genre-scifi',
+  'Драма': 'genre-drama',
+  'Фэнтези': 'genre-fantasy',
+  'Приключения': 'genre-adventure'
+};
+
 function renderTags(container, movie) {
   container.innerHTML = '';
-  [...movie.genres, String(movie.year), '★ ' + movie.rating].forEach(text => {
+
+  // Жанры — с цветом
+  movie.genres.forEach(genre => {
+    const span = document.createElement('span');
+    span.className = 'tag ' + (GENRE_CLASSES[genre] || '');
+    span.textContent = genre;
+    container.appendChild(span);
+  });
+
+  // Год и рейтинг — обычные серые теги
+  [String(movie.year), '★ ' + movie.rating].forEach(text => {
     const span = document.createElement('span');
     span.className = 'tag';
     span.textContent = text;
