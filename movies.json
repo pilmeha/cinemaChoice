@@ -4,62 +4,62 @@
     "year": 2020,
     "rating": 7.4,
     "genres": ["Комедия", "Романтика", "Фантастика"],
-    "poster": "http://www.impawards.com/2020/posters/palm_springs.jpg",
+    "poster": "images/palm_springs.jpg",
     "description": "Бездельник и сестра невесты застревают в праздничном Дне сурка. Ромком с Энди Сэмбергом, покоривший критиков",
-    "trailer": "https://vkvideo.ru/video-223506100_456239608"
+    "trailer": "https://trailers-kinonews.ru/trailers/2020/trailer93791.mp4"
   },
   {
     "title": "Бойфренд из будущего",
     "year": 2013,
     "rating": 7.8,
     "genres": ["Комедия", "Драма", "Романтика", "Фантастика"],
-    "poster": "http://www.impawards.com/intl/uk/2013/posters/about_time.jpg",
+    "poster": "images/about_time.jpg",
     "description": "В поисках идеальной жизни Тим путешествует во времени. Искренняя комедия о любви и будничной красоте",
-    "trailer": "https://vkvideo.ru/video-33598391_167172925"
+    "trailer": "https://trailers-kinonews.ru/trailers/trailer34432.mp4"
   },
   {
     "title": "Ноттинг-Хилл",
     "year": 1999,
     "rating": 7.2,
     "genres": ["Комедия", "Драма", "Романтика"],
-    "poster": "http://www.impawards.com/1999/posters/notting_hill.jpg",
+    "poster": "images/notting_hill.jpg",
     "description": "Владелец книжного магазина влюбляется в самую известную актрису мира. Камерная и обаятельная классика ромкома.",
-    "trailer": "https://vkvideo.ru/video-113857625_456239912"
+    "trailer": "https://trailers-kinonews.ru/trailers/trailer49458.mp4"
   },
   {
     "title": "Полночь в Париже",
     "year": 2011,
     "rating": 7.7,
     "genres": ["Комедия", "Романтика", "Фэнтези"],
-    "poster": "http://www.impawards.com/2011/posters/midnight_in_paris.jpg",
+    "poster": "images/midnight_in_paris.jpg",
     "description": "Писатель попадает в Париж 1920-х и знакомится с Хемингуэем, Фицджеральдом и Пикассо. Красивая и лёгкая сказка для взрослых.",
-    "trailer": "https://vkvideo.ru/video-53258521_456241740"
+    "trailer": "https://trailers-kinonews.ru/trailers/trailer13291.mov"
   },
   {
     "title": "Пенелопа",
     "year": 2006,
     "rating": 6.8,
     "genres": ["Комедия", "Романтика", "Фэнтези"],
-    "poster": "http://www.impawards.com/2008/posters/penelope_ver3.jpg",
+    "poster": "images/penelope_ver3.jpg",
     "description": "Девушка с «проклятием» на лице ищет любовь. Уютная сказка с юмором и приятным послевкусием.",
-    "trailer": "https://vkvideo.ru/video-126776392_456239474"
+    "trailer": "https://trailers-kinonews.ru/trailers/2015/trailer50080.mp4"
   },
   {
     "title": "Отель «Гранд Будапешт»",
     "year": 2014,
     "rating": 8.1,
     "genres": ["Комедия", "Драма", "Приключения"],
-    "poster": "http://www.impawards.com/2014/posters/grand_budapest_hotel_ver17.jpg",
+    "poster": "images/grand_budapest_hotel_ver17.jpg",
     "description": "Визуально безупречная комедия Уэса Андерсона. Каждый кадр — как открытка, диалоги полны искромётного юмора.",
-    "trailer": "https://vkvideo.ru/video-227224074_456239359"
+    "trailer": "https://trailers-kinonews.ru/trailers/trailer40979.mp4"
   },
   {
     "title": "Амели",
     "year": 2001,
     "rating": 8.3,
     "genres": ["Комедия", "Романтика"],
-    "poster": "http://www.impawards.com/2001/posters/amelie_ver1.jpg",
+    "poster": "images/amelie_ver1.jpg",
     "description": "Парижская официантка решает тайно менять жизни окружающих к лучшему. Визуальный шедевр с французским шармом.",
-    "trailer": "https://vkvideo.ru/video-53258521_456243721"
+    "trailer": "https://trailers-kinonews.ru/trailers/2023/trailer117846.mp4"
   }
 ]
