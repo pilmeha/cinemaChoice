@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Приветик:P</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Что посмотрим?</h1>
+            <p>Выбери фильм — потом оставь заявку внизу</p>
+        </header>
+
+        <main>
+            <section id="movie-grid" class="movie-grid" aria-label="Список фильмов"></section>
+        </main>
+
+        <!-- Модальное окно -->
+        <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+            <div class="modal-content">
+                <button id="modal-close" class="modal-close" aria-label="Закрыть">×</button>
+                <img id="modal-poster" class="modal-poster" alt="">
+                <h2 id="modal-title"></h2>
+                <div id="modal-tags" class="tags"></div>
+                <p id="modal-description"></p>
+                <a id="modal-trailer" class="trailer-btn" target="_blank" rel="noopener">Смотреть трейлер</a>
+                <button id="modal-choose" class="choose-btn">Выбрать этот фильм</button>
+            </div>
+        </div>
+
+          <!-- Форма -->
+        <section class="form-section" id="form-section">
+            <h2>Заявка</h2>
+            <form id="pick-form" action="https://formspree.io/f/xqpbzqnq" method="POST">
+                <label>
+                    Фильм
+                    <input type="text" name="movie" id="form-movie" required placeholder="Выбери фильм из списка выше">
+                </label>
+                <label>
+                    Твоё имя
+                    <input type="text" name="name" required>
+                </label>
+                <label>
+                    Комментарий
+                    <textarea name="comment" rows="3"></textarea>
+                </label>
+                <button type="submit">Отправить</button>
+                <p id="form-status" class="form-status"></p>
+            </form>
+        </section>
+
+        <!-- Шаблон карточки фильма -->
+        <template id="movie-card-template">
+            <article class="movie-card" tabindex="0">
+                <img class="card-poster" alt="" loading="lazy">
+                <div class="card-info">
+                    <h3 class="card-title"></h3>
+                    <div class="tags"></div>
+                </div>
+            </article>
+        </template>
+
+        <script src="app.js"></script>
+    </body>
+</html>
