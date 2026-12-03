@@ -54,8 +54,9 @@ async function loadMovies() {
     if (!res.ok) throw new Error('HTTP ' + res.status);
     const movies = await res.json();
 
-    movies.forEach(movie => {
+    movies.forEach((movie, i) => {
       const card = template.content.firstElementChild.cloneNode(true);
+      card.style.animationDelay = (i * 0.03) + 's';
       const img = card.querySelector('.card-poster');
       img.src = movie.poster;
       img.alt = movie.title;

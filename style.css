@@ -134,3 +134,8 @@ body.modal-open {
 @keyframes confettiFall {
   to { transform: translateY(105vh) rotate(720deg); opacity: 0; }
 }
+
+.movie-card { animation: cardIn .35s ease backwards; }
+@keyframes cardIn {
+  from { opacity: 0; transform: translateY(12px); }
+}
