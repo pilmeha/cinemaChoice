@@ -25,7 +25,8 @@ const GENRE_CLASSES = {
   'Фантастика': 'genre-scifi',
   'Драма': 'genre-drama',
   'Фэнтези': 'genre-fantasy',
-  'Приключения': 'genre-adventure'
+  'Приключения': 'genre-adventure',
+  'Мультфильм': 'genre-multfilm'
 };
 
 function renderTags(container, movie) {

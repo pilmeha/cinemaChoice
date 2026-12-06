@@ -125,6 +125,7 @@ body.modal-open {
 .tag.genre-drama     { background: #9c27b0; color: #fff; }
 .tag.genre-fantasy   { background: #673ab7; color: #fff; }
 .tag.genre-adventure { background: #4caf50; color: #fff; }
+.tag.genre-multfilm  { background: #1e3ca1; color: #fff; }
 
 .confetti {
   position: fixed; top: -12px; width: 8px; height: 14px;
